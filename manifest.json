@@ -89,6 +89,42 @@
       "duration_s": 167.1,
       "width": 1920,
       "height": 1080
+    },
+    {
+      "file": "metro-shenyang-720p.mp4",
+      "source": "沈阳地铁-铁西广场这回真到了-final.mp4",
+      "sha256": "756d25a724a998b0307d6ab788d8bd7890c8e7c1b4064394a7baab3c63cdf2f0",
+      "bytes": 26446146,
+      "duration_s": 80.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "metro-shenyang-1080p.mp4",
+      "source": "沈阳地铁-铁西广场这回真到了-final.mp4",
+      "sha256": "56f4d74b49d972416e75faa47efc83d98b832d21b97abe45cbc84253b07e775f",
+      "bytes": 63339850,
+      "duration_s": 80.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "metro-changchun-720p.mp4",
+      "source": "长春地铁-造了半个世纪开回了家-final.mp4",
+      "sha256": "f30222faec755e6bb738c20d78fa95faf592d88fe85d907c60eaa225445a312f",
+      "bytes": 26304279,
+      "duration_s": 80.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "metro-changchun-1080p.mp4",
+      "source": "长春地铁-造了半个世纪开回了家-final.mp4",
+      "sha256": "0e80f13a71fee15e8498993bbdb4945f4c3a48054396827e7d4226fbd9d06d54",
+      "bytes": 62878633,
+      "duration_s": 80.0,
+      "width": 1920,
+      "height": 1080
     }
   ]
 }
