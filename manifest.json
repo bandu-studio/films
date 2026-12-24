@@ -1,0 +1,94 @@
+{
+  "files": [
+    {
+      "file": "christmas-sleigh-720p.mp4",
+      "source": "圣诞老人的雪橇掉进了游乐园-无彩蛋-180秒-第5版.mp4",
+      "sha256": "cd14443b2a53ed36eb642e1d8ce5851ad59f521ba2d56b2246d939d732f5f626",
+      "bytes": 60814795,
+      "duration_s": 180.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "christmas-sleigh-1080p.mp4",
+      "source": "圣诞老人的雪橇掉进了游乐园-无彩蛋-180秒-第5版.mp4",
+      "sha256": "06d4e289e4fb5182cd347a0b9bc93d4025eed87475d0bd5e16733e3963f943a4",
+      "bytes": 90168294,
+      "duration_s": 180.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "lost-ellipsis-720p.mp4",
+      "source": "游乐园弄丢了一个省略号-v2-2026-11-25-final.mp4",
+      "sha256": "d90ab80eb5aed282843576c3d6a102e2f75ce3697cd905dc42553bbce4ee2d88",
+      "bytes": 33850268,
+      "duration_s": 98.4,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "lost-ellipsis-1080p.mp4",
+      "source": "游乐园弄丢了一个省略号-v2-2026-11-25-final.mp4",
+      "sha256": "180658ef439d3da7a2d1763bd375a235ce205d7ee53ea0e45de83e9ed34b9367",
+      "bytes": 86447505,
+      "duration_s": 98.4,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "how-chunjuan-was-born-720p.mp4",
+      "source": "春卷如何诞生-final.mp4",
+      "sha256": "132801d8e7efb97fc0eb897c16af94a5e32d657ed8c8952aab2b796ed8010f22",
+      "bytes": 20646503,
+      "duration_s": 60.0,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "how-chunjuan-was-born-1080p.mp4",
+      "source": "春卷如何诞生-final.mp4",
+      "sha256": "6e615a4c004941ab842d03c45e766094ea0d9227ac5ae3e32030944e757b9b10",
+      "bytes": 61916552,
+      "duration_s": 60.0,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "bike-through-paintings-720p.mp4",
+      "source": "春卷骑车-穿越八种画风-final.mp4",
+      "sha256": "308a6d500abc8edc8a5f8209ad43f9ba5fa9847f80c0b0035b509a6c98bfbca4",
+      "bytes": 17108206,
+      "duration_s": 49.2,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "bike-through-paintings-1080p.mp4",
+      "source": "春卷骑车-穿越八种画风-final.mp4",
+      "sha256": "929fc9fe81345d85042e20442f761c5fdb61c4745e4f1ce18d283ba1c5ab68c8",
+      "bytes": 51061043,
+      "duration_s": 49.2,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "china-railway-720p.mp4",
+      "source": "中国铁路-一张铁路网的七十六年-final.mp4",
+      "sha256": "22ab9919359bed66c3595c49347650bb883ebce390babb970a5fd2b7bcf632bc",
+      "bytes": 58971843,
+      "duration_s": 167.1,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "china-railway-1080p.mp4",
+      "source": "中国铁路-一张铁路网的七十六年-final.mp4",
+      "sha256": "00b2e0f9e969bb9e50c5cc18d00971c363af5d453ee0c5d3771f976b447fe6cb",
+      "bytes": 90339516,
+      "duration_s": 167.1,
+      "width": 1920,
+      "height": 1080
+    }
+  ]
+}
