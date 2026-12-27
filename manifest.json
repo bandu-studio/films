@@ -125,6 +125,42 @@
       "duration_s": 80.0,
       "width": 1920,
       "height": 1080
+    },
+    {
+      "file": "ai-summer-720p.mp4",
+      "source": "AI发展史-第1集-预计用时一个夏天-final.mp4",
+      "sha256": "25b76ec9345b0056cf0b8ada6c9d0b9eed5fdca453257d5d9b815bb6bb77dcb7",
+      "bytes": 38704241,
+      "duration_s": 199.4,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "ai-summer-1080p.mp4",
+      "source": "AI发展史-第1集-预计用时一个夏天-final.mp4",
+      "sha256": "344f83ecb7681869e909ac5f8cfecfc6ecc6827582f5604e5e4ac40669e59e83",
+      "bytes": 44655537,
+      "duration_s": 199.4,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "paper-planes-720p.mp4",
+      "source": "两只纸飞机-final.mp4",
+      "sha256": "e9b6f78a74fcc2ab3fe01d774cf3facd362a6d2ec83c53158d60fdd641f18a02",
+      "bytes": 45236027,
+      "duration_s": 135.4,
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "file": "paper-planes-1080p.mp4",
+      "source": "两只纸飞机-final.mp4",
+      "sha256": "d8cc1a94ab2d5ba1d688061e4d8f85cc6dba11de3a0c11e636b8d4a8f035f890",
+      "bytes": 83447601,
+      "duration_s": 135.4,
+      "width": 1080,
+      "height": 1920
     }
   ]
 }
